@@ -49,9 +49,9 @@
         #instead of "cd dir, ls -l" all the time, use this macro
         if [ $# -eq 1 ] && [ -d $1 ] 
         then
-            cd "$1" && ls -lG --color=auto --classify --indicator-style=slash  --group-directories-first --escape 
+            cd "$1" && gls -lG --color=auto --classify --indicator-style=slash  --group-directories-first --escape 
         else
-            ls -lG --color=auto --classify --indicator-style=slash  --group-directories-first --escape "$@"
+            gls -lG --color=auto --classify --indicator-style=slash  --group-directories-first --escape "$@"
         fi
     }
     function ~() { c ~  }

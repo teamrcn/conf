@@ -5,6 +5,7 @@
 #Amphetamine #keep awake
 #The Unarchiver 
 #pathfinder
+export HOMEBREW_NO_ASK=1
 
 #========Brew
 #aircrack-ng
