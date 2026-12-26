@@ -125,12 +125,12 @@ chmod a+x ~/.bitbar/bitbar.worldclock.sh
 
 
 #=============sublime
-mkdir -p  "~/Library/Application Support/com.colliderli.iina/input_conf"
-cp iina_custom.conf "~/Library/Application Support/com.colliderli.iina/input_conf"
+mkdir -p "$HOME/Library/Application Support/com.colliderli.iina/input_conf"
+cp iina_custom.conf "$HOME/Library/Application Support/com.colliderli.iina/input_conf"
 
 
 #=============sublime
-ln -s /Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl /usr/local/bin/subl
+ln -sf "/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl" "$(brew --prefix)/bin/subl"
 
 
 #=============osx related

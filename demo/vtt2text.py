@@ -72,6 +72,9 @@ def merge_short_lines(lines):
     buffer = ''
     for line in lines:
         if line == "" or re.match('^\d{2}:\d{2}$', line):
+            if buffer:
+                yield buffer.strip()
+                buffer = ''
             yield '\n' + line
             continue
 
@@ -80,7 +83,8 @@ def merge_short_lines(lines):
         else:
             yield buffer.strip()
             buffer = line
-    yield buffer
+    if buffer:
+        yield buffer.strip()
 
 
 def main():

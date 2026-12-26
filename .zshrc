@@ -266,6 +266,7 @@
     case $OSTYPE  in
     	darwin*)
             # commands for OS X go here
+            alias python=python3
     	;;
     	linux*)
             # commands for Linux go here

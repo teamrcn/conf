@@ -1,6 +1,6 @@
 sublimedir = "$(HOME)/Library/Application Support/Sublime Text/Packages/User"
 
-.PHONEY: install
+.PHONY: install
 install:
 	cp -nv .gitconfig ~/
 	cp -nv .gitignore ~/
@@ -28,11 +28,11 @@ install:
 	cp vim/text.vim ~/.vim/syntax
 
 
-.PHONEY: utc
+.PHONY: utc
 utc:
 	sudo ln -sf /usr/share/zoneinfo/UTC /etc/localtime
 
-.PHONEY: est
+.PHONY: est
 est:
 	# sudo systemsetup -listtimezones
 	sudo systemsetup -settimezone America/New_York
